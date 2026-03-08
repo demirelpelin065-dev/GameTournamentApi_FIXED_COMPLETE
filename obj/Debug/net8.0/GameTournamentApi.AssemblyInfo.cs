@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GameTournamentApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+35371b9cb7020324ae9f5961e014261aaf263531")]
 [assembly: System.Reflection.AssemblyProductAttribute("GameTournamentApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GameTournamentApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
