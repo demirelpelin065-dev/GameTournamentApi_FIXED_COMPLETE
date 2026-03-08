@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 0,
+    "Title": "",
+    "Time": "0001-01-01T00:00:00",
+    "TournamentId": 0
+  },
+  {
+    "Id": 1,
+    "Title": "New Match",
+    "Time": "2026-06-01T18:00:00",
+    "TournamentId": 2
+  },
+  {
+    "Id": 2,
+    "Title": "New Match",
+    "Time": "2026-06-01T18:00:00",
+    "TournamentId": 2
+  },
+  {
+    "Id": 3,
+    "Title": "Ny Match",
+    "Time": "2026-06-01T18:00:00",
+    "TournamentId": 2
+  }
+]
